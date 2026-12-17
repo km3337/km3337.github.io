@@ -51,21 +51,17 @@ export const CASE_STUDIES: CaseStudy[] = [
         summary: "A pixel-art, portrait-mode shooter set on the Brooklyn subway, playable as a free demo right in the browser.",
         result: "Playable browser demo",
         role: "Creator: game design, pixel art and programming",
-        collaborators: [],
+        collaborators: ["Lord Sean - Music"],
         heroImage: { src: "/work/flatbush-tactics/ali_portrait.png", alt: "Ali, the first playable freelancer in Flatbush Tactics", contain: true },
         challenge: "Build a cover shooter that feels good one-handed on a phone: every fight has to read at a glance on a 360x780 pixel screen, and the controls have to work with a thumb as well as a mouse.",
         decisions: [
             {
-                heading: "Pixel art at 1x, scaled whole",
-                body: "Every sprite, background and UI element is drawn in Aseprite at 1x for a 360x780 screen and scaled up on the pixel grid, so the art stays crisp from a phone to a desktop window.",
+                heading: "A phone game you don't have to turn sideways",
+                body: "I wanted to build a game that took advantage of the natural orientation of a phone -- portrait mode, first person perspective. I felt the game should be mobile first in terms of design, but still playable across platforms. Tap to fire, hold to charge a shot that locks onto the enemy under the reticle, and flick to duck into cover and reload. Enemies telegraph their attacks with a wind-up, so cover timing is the core skill.",
             },
             {
-                heading: "Tap, hold and flick",
-                body: "Tap to fire, hold to charge a shot that locks onto the enemy under the reticle, and flick to duck into cover and reload. Enemies telegraph their attacks with a wind-up, so cover timing is the core skill.",
-            },
-            {
-                heading: "A run across the subway map",
-                body: "Each run picks a line on a generated stage map of real Brooklyn stops, with fights, events and shops between you and the Last Stop.",
+                heading: "NYC Subway inspired art direction",
+                body: "Like many New Yorkers, I take the train almost every day. I wanted to make a game that captured what it felt like to travel on the MTA at night, as a kid who had no choice. Things used to be dangerous! It's gotten technically better, but the feeling of having to keep your head on a swivel, and be ready for a random encounter, made me want to make a dungeon crawler with the same setting.",
             },
         ],
         outcome: {
@@ -78,24 +74,23 @@ export const CASE_STUDIES: CaseStudy[] = [
     },
     {
         slug: "instant-ads",
-        draft: true,
         title: "Instant Ads",
         year: "2026",
         tags: ["engineering"],
         summary: "A lightweight, modular way for organizers to launch Eventbrite ads from anywhere in the organizer workspace.",
         result: "+19% event-to-ad conversion",
         role: "Senior Software Engineer, Ads Creator Experience",
-        collaborators: [],
+        collaborators: ["Ads Engineering team"],
         heroImage: { src: "/work/instant-ads/key.png", alt: "Eventbrite brand mark", contain: true },
         challenge: "Organizers had a hard time getting from core event management to the ad creation platform. Engineering was on a holiday time crunch and needed a solution that was quick, stable, and worked with both the legacy organizer pages and the new rebrand.",
         decisions: [
             {
-                heading: "Bring the ad flow to the organizer",
-                body: "Rather than forcing users to navigate back and forth between separate experiences, and rebuilding multiple components, I reused components from our new design system and integrated a smaller, portable version of our ad creation workflow.",
+                heading: "Bring the ad flow to organizers",
+                body: "Rather than forcing users to navigate back and forth between separate experiences, I deployed a new library from a recent migration and integrated a smaller, portable version of our ad creation workflow.",
             },
             {
                 heading: "A lightweight, modular form",
-                body: "A lightweight module creates a smaller version of our existing form object, paired with validations from our Stripe integration. Entry points use the organizer's existing ad creation history to change the experience they see.",
+                body: "A lightweight module creates a smaller version of our existing form state, paired with validations from our Stripe integration. Entry points used the organizer's existing ad creation history to recommend configurations for ads, with redirects to the existing creation flow for users who prefer to manage their settings.",
             },
             {
                 heading: "Budget suggestions from real spend",
@@ -103,21 +98,20 @@ export const CASE_STUDIES: CaseStudy[] = [
             },
         ],
         outcome: {
-            summary: "Shipped before the holidays. Conversion from event creation to ad creation went up 19%.",
+            summary: "Conversion from event creation to ad creation went up 19%.",
             metrics: [
                 { value: "+19%", label: "conversion from event creation to ad creation" },
-                { value: "On time", label: "shipped before the holiday rush" },
+                { value: "On time", label: "shipped in 2 weeks, before the holiday rush" },
             ],
         },
     },
     {
         slug: "the-children",
-        draft: true,
         title: "The Children",
         year: "2025",
         tags: ["engineering", "creative"],
         summary: "Legally distinct versions of Reddit, Google Search, Google Maps and an iPhone call, built as web apps to run live on set for the film The Children.",
-        result: "Saved thousands in post-production VFX",
+        result: "Live digital set pieces, shot in camera",
         role: "Lead Playback Animator",
         heroImage: {
             type: "video",
